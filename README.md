@@ -17,7 +17,7 @@ Computer Engineering student focused on building AI models, UI applications, and
 
 ### 📊 GitHub Metrics
 
-![Kerem's GitHub stats](https://github-readme-stats.vercel.app/api?username=keremoztopuz&show_icons=true&theme=transparent&hide_border=true)
+![Kerem's GitHub stats]((https://streak-stats.demolab.com/?user=keremoztopuz)](https://git.io/streak-stats))
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=keremoztopuz&layout=compact&theme=transparent&hide_border=true)
 
 ### 📬 Contact & Links
