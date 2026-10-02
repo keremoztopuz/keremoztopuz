@@ -5,7 +5,7 @@ Computer Engineering student focused on building AI models, UI applications, and
 ### 🛠 Technical Stack
 
 * **Languages:** Python, Swift, C#
-* **Backend:** Flask
+* **Backend:** Flask, FastAPI
 * **Data & Infrastructure:** PostgreSQL, Core Data
 * **Tools:** Git, GitHub Actions, Unity, Xcode
 
